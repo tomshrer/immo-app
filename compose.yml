@@ -1,0 +1,12 @@
+version: "3.1"
+
+services:
+  pgsql:
+    image: "postgres:15"
+    ports:
+      - "5432:5432"
+    restart: always 
+    environment:
+      POSTGRES_USER: yourusername4
+      POSTGRES_PASSWORD: yourpassword4
+      POSTGRES_DB: yourdatabase4
